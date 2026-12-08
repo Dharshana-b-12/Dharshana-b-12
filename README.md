@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e1626,100:4de1ff&height=200&section=header&text=DHARSHANA%20BALASUBRAMANIAM&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1c1410,100:b8741a&height=200&section=header&text=DHARSHANA%20BALASUBRAMANIAM&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=4DE1FF&center=true&vCenter=true&width=640&lines=MCA+Student+at+Kongu+Engineering+College;Aspiring+Software+Developer;Technical+Support+Engineer+in+the+making;Learning+AI+%26+Web+Development" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=F5C26B&center=true&vCenter=true&width=640&lines=MCA+Student+at+Kongu+Engineering+College;Aspiring+Software+Developer;Technical+Support+Engineer+in+the+making;Learning+AI+%26+Web+Development" alt="Typing intro" />
 </p>
 
 ---
@@ -23,15 +23,15 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img width="49%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
-  <img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img width="49%" src="./profile-summary-card-output/gruvbox/0-profile-details.svg" />
+  <img width="49%" src="./profile-summary-card-output/gruvbox/3-stats.svg" />
 </p>
 <p align="center">
-  <img width="49%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
-  <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+  <img width="49%" src="./profile-summary-card-output/gruvbox/1-repos-per-language.svg" />
+  <img width="49%" src="./profile-summary-card-output/gruvbox/2-most-commit-language.svg" />
 </p>
 <p align="center">
-  <img width="60%" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" />
+  <img width="60%" src="./profile-summary-card-output/gruvbox/4-productive-time.svg" />
 </p>
 
 ---
@@ -54,4 +54,4 @@
   <a href="mailto:dharshanadev3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4de1ff,100:0e1626&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b8741a,100:1c1410&height=100&section=footer" width="100%" />
