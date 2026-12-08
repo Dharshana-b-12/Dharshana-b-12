@@ -28,24 +28,18 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dharshana-b-12&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dharshana-b-12&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
+</p>
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+</p>
+<p align="center">
+  <img width="60%" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" />
 </p>
 
-## 🔥 Streak
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Dharshana-b-12&theme=tokyonight&hide_border=true" />
-</p>
-
-## 🏆 Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Dharshana-b-12&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" />
-</p>
-
-## 📈 Contribution Graph
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dharshana-b-12&theme=react-dark&hide_border=true" />
-</p>
+---
 
 ## 🛠 Tech Stack
 <p>
@@ -58,11 +52,8 @@
 </p>
 
 ---
-
 ## 📫 Connect With Me
 <p>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/dharshana-balasubramaniam-aa862734b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:dharshanadev3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4de1ff,100:0e1626&height=100&section=footer" width="100%" />
